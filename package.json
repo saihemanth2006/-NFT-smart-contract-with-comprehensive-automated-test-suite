@@ -1,0 +1,26 @@
+{
+  "name": "-nft-smart-contract-with-comprehensive-automated-test-suite",
+  "version": "1.0.0",
+  "description": "ERC-721 NFT collection with Hardhat tests and Dockerized setup",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saihemanth2006/-NFT-smart-contract-with-comprehensive-automated-test-suite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/saihemanth2006/-NFT-smart-contract-with-comprehensive-automated-test-suite/issues"
+  },
+  "homepage": "https://github.com/saihemanth2006/-NFT-smart-contract-with-comprehensive-automated-test-suite#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.4"
+  }
+}
